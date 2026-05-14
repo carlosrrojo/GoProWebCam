@@ -1,0 +1,21 @@
+[project]
+name = "gopro-streamer"
+version = "0.1.0"
+description = "GoPro USB Streaming Linux Desktop App"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "PyQt6",
+    "pygobject",
+    "httpx",
+    "zeroconf",
+    "structlog",
+    "psutil",
+    "netifaces",
+    "python-dotenv",
+    "qasync",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
